@@ -1,17 +1,20 @@
 ---
-import Layout from '../layouts/MainGridLayout.astro'
-import {getSortedPosts} from '../utils/content-utils'
-import {getPostUrlBySlug} from '../utils/url-utils'
-import papers from '../papers.json'
-import study from '../study.json'
-import repos from '../repos.json'
-export function getStaticPaths(){
- return ['projects','study','papers'].map((section,i)=>({params:{section},props:{title:['项目展示','学习笔记','论文笔记'][i]}}))
+import Layout from "../layouts/MainGridLayout.astro";
+import papers from "../papers.json";
+import repos from "../repos.json";
+import study from "../study.json";
+import { getSortedPosts } from "../utils/content-utils";
+import { getPostUrlBySlug } from "../utils/url-utils";
+export function getStaticPaths() {
+	return ["projects", "study", "papers"].map((section, i) => ({
+		params: { section },
+		props: { title: ["项目展示", "学习笔记", "论文笔记"][i] },
+	}));
 }
-const {title}=Astro.props
-const section=Astro.params.section
-const posts=(await getSortedPosts()).filter(p=>p.data.category===title)
-const groups=[...new Set(papers.map(p=>p.group))]
+const { title } = Astro.props;
+const section = Astro.params.section;
+const posts = (await getSortedPosts()).filter((p) => p.data.category === title);
+const groups = [...new Set(papers.map((p) => p.group))];
 ---
 <Layout title={title}>
 <article data-pagefind-body class="card-base p-6 md:p-9 text-90">
