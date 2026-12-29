@@ -3,8 +3,8 @@ title: 成本极低的机器猫
 published: 2025-11-23
 description: '这个项目是研究生刚入学自己做的第一个小项目，大部分东西都是开源的，自己在语音控制方面做了一些修改，采用天问ASRPRO语音开发板'
 image: ''
-tags: [project]
-category: 'project'
+tags: [机器人, 语音控制]
+category: 项目展示
 draft: false 
 lang: 'zh_CN'
 ---

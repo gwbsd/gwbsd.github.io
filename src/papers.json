@@ -1,0 +1,167 @@
+[
+  {
+    "title": "Fast-RUA",
+    "group": "RUA",
+    "url": "https://github.com/gwbsd/study-notes-resources/tree/main/papers/embodied-intelligence/RUA/Fast-RUA/"
+  },
+  {
+    "title": "PyRUA-Lean",
+    "group": "RUA",
+    "url": "https://github.com/gwbsd/study-notes-resources/tree/main/papers/embodied-intelligence/RUA/PyRUA-Lean/"
+  },
+  {
+    "title": "MobileRUA",
+    "group": "RUA",
+    "url": "https://github.com/gwbsd/study-notes-resources/tree/main/papers/embodied-intelligence/RUA/MobileRUA/"
+  },
+  {
+    "title": "Native-RUA",
+    "group": "RUA",
+    "url": "https://github.com/gwbsd/study-notes-resources/tree/main/papers/embodied-intelligence/RUA/Native-RUA/"
+  },
+  {
+    "title": "TurboRUA",
+    "group": "RUA",
+    "url": "https://github.com/gwbsd/study-notes-resources/tree/main/papers/embodied-intelligence/RUA/TurboRUA/"
+  },
+  {
+    "title": "Unified-RUA",
+    "group": "RUA",
+    "url": "https://github.com/gwbsd/study-notes-resources/tree/main/papers/embodied-intelligence/RUA/Unified-RUA/"
+  },
+  {
+    "title": "TACO: Steering Vision-Language-Action Models as Anti-Exploration",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/tree/main/papers/embodied-intelligence/VLA/TACO/"
+  },
+  {
+    "title": "CycleVLA: Proactive Self-Correcting Vision-Language-Action Models via Subtask Backtracking and Minimum Bayes Risk Decoding",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/cyclevla-proactive-self-correcting-vision-language-action-models-via-subtask-backtracking.md"
+  },
+  {
+    "title": "FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/failsafe-reasoning-and-recovery-from-failures-in-vision-language-action-models.md"
+  },
+  {
+    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/openvla-an-open-source-vision-language-action-model.md"
+  },
+  {
+    "title": "SAFE: Multitask Failure Detection for Vision-Language-Action Models",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/safe-multitask-failure-detection-for-vision-language-action-models.md"
+  },
+  {
+    "title": "VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/vlsa-vision-language-action-models-with-plug-and-play-safety-constraint-layer.md"
+  },
+  {
+    "title": "A Unified Framework for Real-Time Failure Handling in Robotics Using Vision-Language Models, Reactive Planner and Behavior Trees",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/a-unified-framework-for-real-time-failure-handling-in-robotics-using-vision-language-model.md"
+  },
+  {
+    "title": "AHA: A VISION-LANGUAGE-MODEL FOR DETECTING AND REASONING OVER FAILURES IN ROBOTIC MANIPULATION",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/aha-a-vision-language-model-for-detecting-and-reasoning-over-failures-in-robotic-manipulat.md"
+  },
+  {
+    "title": "Automating Robot Failure Recovery Using Vision-Language Models With Optimized Prompts",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/automating-robot-failure-recovery-using-vision-language-models-with-optimized-prompts.md"
+  },
+  {
+    "title": "Code-as-Monitor: Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/code-as-monitor-constraint-aware-visual-programming-for-reactive-and-proactive-robotic-fai.md"
+  },
+  {
+    "title": "DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/doremi-grounding-language-model-by-detecting-and-recovering-from-plan-execution-misalignme.md"
+  },
+  {
+    "title": "OmniManip: Towards General Robotic Manipulation via Object-Centric Interaction Primitives as Spatial Constraints",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/omnimanip-towards-general-robotic-manipulation-via-object-centric-interaction-primitives-a.md"
+  },
+  {
+    "title": "RACER: Rich Language-Guided Failure Recovery Policies for Imitation Learning",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/racer-rich-language-guided-failure-recovery-policies-for-imitation-learning.md"
+  },
+  {
+    "title": "REFLECT: Summarizing Robot Experiences for FaiLure Explanation and CorrecTion",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/reflect-summarizing-robot-experiences-for-failure-explanation-and-correction.md"
+  },
+  {
+    "title": "RoboFAC: A Comprehensive Framework for Robotic Failure Analysis and Correction",
+    "group": "VLA",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/embodied-intelligence/VLA/robofac-a-comprehensive-framework-for-robotic-failure-analysis-and-correction.md"
+  },
+  {
+    "title": "VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model",
+    "group": "WM",
+    "url": "https://github.com/gwbsd/study-notes-resources/tree/main/papers/embodied-intelligence/WM/VLAW/"
+  },
+  {
+    "title": "Towards Realistic UAV Vision-Language Navigation",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/01-towards-realistic-uav-vision-language-navigation.md"
+  },
+  {
+    "title": "Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/02-video2bev-transforming-drone-videos-to-bevs-for-video-based-geo-localization.md"
+  },
+  {
+    "title": "UAV-Flow Colosseo: A Real-World Benchmark for  Flying-on-a-Word UAV Imitation Learning",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/03-uav-flow-colosseo-a-real-world-benchmark-for-flying-on-a-word-uav-imitation-learning.md"
+  },
+  {
+    "title": "AeroDuo: Aerial Duo for UAV-based Vision and Language Navigation",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/04-aeroduo-aerial-duo-for-uav-based-vision-and-language-navigation.md"
+  },
+  {
+    "title": "AUTOFLY: VISION-LANGUAGE-ACTION MODEL FOR  UAV AUTONOMOUS NAVIGATION IN THE WILD",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/05-autofly-vision-language-action-model-for-uav-autonomous-navigation-in-the-wild.md"
+  },
+  {
+    "title": "CognitiveDrone: A VLA Model and Evaluation Benchmark for Real-Time Cognitive Task Solving and Reasoning in UAVs",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/06-cognitivedrone-a-vla-model-and-evaluation-benchmark-for-real-time-cognitive-task-solving-a.md"
+  },
+  {
+    "title": "RaceVLA: VLA-based Racing Drone Navigation with Human-like  Behaviour",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/07-racevla-vla-based-racing-drone-navigation-with-human-like-behaviour.md"
+  },
+  {
+    "title": "LLM-Land: Large Language Models for  Context-Aware Drone Landing",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/08-llm-land-large-language-models-for-context-aware-drone-landing.md"
+  },
+  {
+    "title": "HUGE-Bench: A Benchmark for High-Level UAV  Vision-Language-Action Tasks",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/09-huge-bench-a-benchmark-for-high-level-uav-vision-language-action-tasks.md"
+  },
+  {
+    "title": "AerialVLA: A Vision-Language-Action Model for  UAV Navigation via Minimalist End-to-End  Control",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/10-aerialvla-a-vision-language-action-model-for-uav-navigation-via-minimalist-end-to-end-cont.md"
+  },
+  {
+    "title": "SEMANTICALLYAWAREUAVLANDINGSITEASSESSMENTFROMREMOTESENSING  IMAGERYVIAMULTIMODALLARGELANGUAGEMODELS",
+    "group": "无人机",
+    "url": "https://github.com/gwbsd/study-notes-resources/blob/main/papers/uav/11-semanticallyawareuavlandingsiteassessmentfromremotesensing-imageryviamultimodallargelangua.md"
+  }
+]

@@ -1,51 +1,57 @@
 ---
-title: Simple Guides for Fuwari
+title: 这个博客怎么用？从我的机器猫「柠檬水」说起
 published: 2024-04-01
-description: "How to use this blog template."
-image: "./cover.jpeg"
-tags: ["Fuwari", "Blogging", "Customization"]
-category: Guides
+updated: 2026-12-29
+description: 想看机器猫怎么听懂指令，想补强化学习，或者想找一篇无人机论文？这里写了三条路线，也给以后的自己留一份发文备忘。
+tags: [博客, Astro, GitHub]
+category: 学习笔记
 draft: false
+lang: zh_CN
 ---
 
-> Cover image source: [Source](https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/208fc754-890d-4adb-9753-2c963332675d/width=2048/01651-1456859105-(colour_1.5),girl,_Blue,yellow,green,cyan,purple,red,pink,_best,8k,UHD,masterpiece,male%20focus,%201boy,gloves,%20ponytail,%20long%20hair,.jpeg)
+「柠檬水」是我给机器猫取的名字。刚上研究生时做的第一个小项目，大部分东西都能找到开源方案，我自己动手改得比较多的是语音控制，用的是天问 ASRPRO 语音开发板。
 
-This blog template is built with [Astro](https://astro.build/). For the things that are not mentioned in this guide, you may find the answers in the [Astro Docs](https://docs.astro.build/).
+假如过了半年，我又想给它加一条口令，我大概还记得「柠檬水」，但肯定得翻半天才能找到当时那篇文章。尤其是它的标题叫《成本极低的机器猫》，连「柠檬水」三个字都没有。
 
-## Front-matter of Posts
+所以我给博客分了几个入口。记得自己当时想干什么，就能顺着找回来。
+
+## 来找东西的话，从这里走
+
+- **想动手做一个。** 去[项目展示](/projects/)，先看《成本极低的机器猫》。往下翻是我的公开仓库，想看看这个博客是怎么搭的，就点 `gwbsd.github.io`。
+- **想把一个概念弄明白。** 去[学习笔记](/study/)。比如刚接触强化学习，可以从格子世界那个例子往下读。专题笔记里还有 MuJoCo 和 VLA 入门，碰到浏览器直接显示源码的情况，把文件另存为 `.html`，再用浏览器打开。
+- **记得论文的大方向，忘了名字。** 去[论文笔记](/papers/)。比如想找让机器人操作工具的 Fast-RUA，点 RUA 就能看到。想看无人机怎么跟着语言指令走，直接跳到「无人机」。点标题会打开 GitHub 上的笔记。
+
+只记得大概是哪年写的，就去翻[归档](/archive/)。
+
+## 留给下次写博客的我
+
+假设这次真给「柠檬水」加了新口令。只是改了一处配置，就把变化补在原文里，顺手改一下 `updated`。如果从接线到测试都值得单独讲一遍，再开新文章。
+
+在博客仓库根目录运行：
+
+```bash
+pnpm new-post lemon-voice/index
+pnpm dev
+```
+
+打开 `src/content/posts/lemon-voice/index.md`，保留脚本填好的发布日期，把开头几项改成这样：
 
 ```yaml
----
-title: My First Blog Post
-published: 2023-09-09
-description: This is the first post of my new Astro blog.
-image: ./cover.jpg
-tags: [Foo, Bar]
-category: Front-end
-draft: false
----
+title: 给「柠檬水」加一条语音指令
+description: 从一句口令到一个动作，记下开发板怎么接、指令怎么配、最后怎么测。
+category: 项目展示
+tags: [机器人, 语音控制, ASRPRO]
+draft: true
 ```
 
-| Attribute     | Description                                                                                                                                                                                                 |
-|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `title`       | The title of the post.                                                                                                                                                                                      |
-| `published`   | The date the post was published.                                                                                                                                                                            |
-| `description` | A short description of the post. Displayed on index page.                                                                                                                                                   |
-| `image`       | The cover image path of the post.<br/>1. Start with `http://` or `https://`: Use web image<br/>2. Start with `/`: For image in `public` dir<br/>3. With none of the prefixes: Relative to the markdown file |
-| `tags`        | The tags of the post.                                                                                                                                                                                       |
-| `category`    | The category of the post.                                                                                                                                                                                   |
-| `draft`        | If this post is still a draft, which won't be displayed.                                                                                                                                                    |
+分类决定文章出现在哪一页，所以这里要写完整的「项目展示」。如果只想记一下 ASRPRO 的用法，分类就填「学习笔记」。板子的型号放进标签里，以后换个项目还能顺着它找回来。
 
-## Where to Place the Post Files
+接线图跟文章放在同一个文件夹，正文里写 `![语音板接线图](./wiring.jpg)`。发之前把 `draft` 改成 `false`，跑一遍 `pnpm build`，再用 `pnpm preview` 看成品。开发时能看到草稿，正式构建会把它藏起来。
 
+## 论文笔记只维护一份
 
+拿 Fast-RUA 来说，补充实验结果，直接改[这份精读笔记](https://github.com/gwbsd/study-notes-resources/tree/main/papers/embodied-intelligence/RUA/Fast-RUA/)。博客链接指向那里，读者点进去就能看到改动。
 
-Your post files should be placed in `src/content/posts/` directory. You can also create sub-directories to better organize your posts and assets.
+如果是新读了一篇论文，还要在对应方向的 README 里加上标题和链接。下次博客构建时，脚本会重新读取目录，更新论文列表、专题文件名和公开仓库列表。GitHub 暂时连不上时，页面会沿用仓库里保存的清单。
 
-```
-src/content/posts/
-├── post-1.md
-└── post-2/
-    ├── cover.png
-    └── index.md
-```
+所以，**原文改了，点进去就能看。目录里多了一篇，要等博客重新构建并发布。** 下次找不到新文章，先检查这两处。

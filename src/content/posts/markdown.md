@@ -2,8 +2,8 @@
 title: Markdown教程
 published: 2025-11-05
 description: 简单总结一些语法，方便使用查看
-tags: [教程]
-category: 教程
+tags: [Markdown]
+category: 学习笔记
 draft: false
 lang: 'zh_CN'
 ---

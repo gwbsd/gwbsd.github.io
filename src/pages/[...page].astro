@@ -18,6 +18,7 @@ const len = page.data.length;
 ---
 
 <MainGridLayout>
+    {page.currentPage===1 && <div class="grid grid-cols-3 gap-3 mb-4">{[["projects","项目展示"],["study","学习笔记"],["papers","论文笔记"]].map(([path,label])=><a class="card-base text-90 font-bold text-center py-5 hover:text-[var(--primary)]" href={`/${path}/`}>{label}</a>)}</div>}
     <PostPage page={page}></PostPage>
     <Pagination class="mx-auto onload-animation" page={page} style={`animation-delay: calc(var(--content-delay) + ${(len)*50}ms)`}></Pagination>
 </MainGridLayout>

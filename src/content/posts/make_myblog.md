@@ -1,10 +1,10 @@
- ---
+---
 title: 如何搭建自己的BLOG
 published: 2025-11-05
 description: '这个页面的由来与方法'
 image: ''
-tags: []
-category: ''
+tags: [Astro, 博客]
+category: 学习笔记
 draft: false 
 lang: 'zh_CN'
 ---

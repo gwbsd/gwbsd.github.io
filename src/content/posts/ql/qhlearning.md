@@ -3,8 +3,8 @@ title: 关于强化学习的总结
 published: 2025-11-08
 description: ''
 image: ''
-tags: []
-category: ''
+tags: [强化学习]
+category: 学习笔记
 draft: false 
 lang: 'zh_CN'
 ---

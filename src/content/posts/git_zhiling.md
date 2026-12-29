@@ -3,8 +3,8 @@ title: 一些常用的git指令
 published: 2026-03-31
 description: ''
 image: ''
-tags: []
-category: ''
+tags: [Git]
+category: 学习笔记
 draft: false 
 lang: 'zh_CN'
 ---
