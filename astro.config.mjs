@@ -26,7 +26,7 @@ import { pluginCustomCopyButton } from "./src/plugins/expressive-code/custom-cop
 
 // https://astro.build/config
 export default defineConfig({
-	site: "https://gwbsd.netlify.app",
+	site: process.env.PAGES_SITE_URL || "https://gwbsd.netlify.app",
 	base: "/",
 	trailingSlash: "always",
 	integrations: [
