@@ -21,6 +21,7 @@ interface Post {
 		tags: string[];
 		category?: string;
 		published: Date;
+		updated?: Date;
 	};
 }
 
@@ -107,7 +108,7 @@ onMount(async () => {
                 <a
                         href={getPostUrlBySlug(post.slug)}
                         aria-label={post.data.title}
-                        class="group btn-plain !block h-10 w-full rounded-lg hover:text-[initial]"
+                        class="group btn-plain !block h-16 w-full rounded-lg hover:text-[initial]"
                 >
                     <div class="flex flex-row justify-start items-center h-full">
                         <!-- date -->
@@ -134,6 +135,7 @@ onMount(async () => {
                      text-75 pr-8 whitespace-nowrap overflow-ellipsis overflow-hidden"
                         >
                             {post.data.title}
+                            {#if post.data.updated && post.data.updated > post.data.published}<span class="block text-xs font-normal text-50">最近更新 {post.data.updated.toISOString().slice(0,10)}</span>{/if}
                         </div>
 
                         <!-- tag list -->

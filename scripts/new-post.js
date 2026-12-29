@@ -45,6 +45,7 @@ if (!fs.existsSync(dirPath)) {
 const content = `---
 title: ${args[0]}
 published: ${getDate()}
+# updated: YYYY-MM-DD（正文修改后取消注释，填写实际更新日期）
 description: ''
 image: ''
 tags: []

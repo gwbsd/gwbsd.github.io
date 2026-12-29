@@ -1,0 +1,123 @@
+{
+	"papers/embodied-intelligence/RUA/Fast-RUA/": ["2026-12-28", "2026-12-28"],
+	"papers/embodied-intelligence/RUA/PyRUA-Lean/": ["2026-12-28", "2026-12-28"],
+	"papers/embodied-intelligence/RUA/MobileRUA/": ["2026-12-28", "2026-12-28"],
+	"papers/embodied-intelligence/RUA/Native-RUA/": ["2026-12-28", "2026-12-28"],
+	"papers/embodied-intelligence/RUA/TurboRUA/": ["2026-12-28", "2026-12-28"],
+	"papers/embodied-intelligence/RUA/Unified-RUA/": ["2026-12-28", "2026-12-28"],
+	"papers/embodied-intelligence/VLA/TACO/": ["2026-12-28", "2026-12-28"],
+	"papers/embodied-intelligence/VLA/cyclevla-proactive-self-correcting-vision-language-action-models-via-subtask-backtracking.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/failsafe-reasoning-and-recovery-from-failures-in-vision-language-action-models.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/openvla-an-open-source-vision-language-action-model.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/safe-multitask-failure-detection-for-vision-language-action-models.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/vlsa-vision-language-action-models-with-plug-and-play-safety-constraint-layer.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/a-unified-framework-for-real-time-failure-handling-in-robotics-using-vision-language-model.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/aha-a-vision-language-model-for-detecting-and-reasoning-over-failures-in-robotic-manipulat.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/automating-robot-failure-recovery-using-vision-language-models-with-optimized-prompts.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/code-as-monitor-constraint-aware-visual-programming-for-reactive-and-proactive-robotic-fai.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/doremi-grounding-language-model-by-detecting-and-recovering-from-plan-execution-misalignme.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/omnimanip-towards-general-robotic-manipulation-via-object-centric-interaction-primitives-a.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/racer-rich-language-guided-failure-recovery-policies-for-imitation-learning.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/reflect-summarizing-robot-experiences-for-failure-explanation-and-correction.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/VLA/robofac-a-comprehensive-framework-for-robotic-failure-analysis-and-correction.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/embodied-intelligence/WM/VLAW/": ["2026-12-28", "2026-12-28"],
+	"papers/uav/01-towards-realistic-uav-vision-language-navigation.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/02-video2bev-transforming-drone-videos-to-bevs-for-video-based-geo-localization.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/03-uav-flow-colosseo-a-real-world-benchmark-for-flying-on-a-word-uav-imitation-learning.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/04-aeroduo-aerial-duo-for-uav-based-vision-and-language-navigation.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/05-autofly-vision-language-action-model-for-uav-autonomous-navigation-in-the-wild.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/06-cognitivedrone-a-vla-model-and-evaluation-benchmark-for-real-time-cognitive-task-solving-a.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/07-racevla-vla-based-racing-drone-navigation-with-human-like-behaviour.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/08-llm-land-large-language-models-for-context-aware-drone-landing.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/09-huge-bench-a-benchmark-for-high-level-uav-vision-language-action-tasks.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/10-aerialvla-a-vision-language-action-model-for-uav-navigation-via-minimalist-end-to-end-cont.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"papers/uav/11-semanticallyawareuavlandingsiteassessmentfromremotesensing-imageryviamultimodallargelangua.md": [
+		"2026-06-04",
+		"2026-06-04"
+	],
+	"学习笔记/Cosmos世界模型学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/H3视频生成学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/JEPA世界模型学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/MuJoCo具身智能仿真学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/VLA入门学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/VLN视觉语言导航学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/World Action Model学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/π0.5学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/π0.6学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/一口气看懂VLA学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/世界模型01学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/四个开源VLA实战学习笔记.html": ["2026-12-28", "2026-12-28"],
+	"学习笔记/机器人数据集学习笔记.html": ["2026-12-28", "2026-12-28"]
+}

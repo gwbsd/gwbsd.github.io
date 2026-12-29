@@ -1,9 +1,11 @@
 ---
 import Layout from "../layouts/MainGridLayout.astro";
+import times from "../noteDates.json";
 import papers from "../papers.json";
 import repos from "../repos.json";
 import study from "../study.json";
 import { getSortedPosts } from "../utils/content-utils";
+import { formatDateToYYYYMMDD as day } from "../utils/date-utils";
 import { getPostUrlBySlug } from "../utils/url-utils";
 export function getStaticPaths() {
 	return ["projects", "study", "papers"].map((section, i) => ({
@@ -14,23 +16,31 @@ export function getStaticPaths() {
 const { title } = Astro.props;
 const section = Astro.params.section;
 const posts = (await getSortedPosts()).filter((p) => p.data.category === title);
+const dates: Record<string, string[]> = times;
+function stamp(key: string) {
+	const [first, last] = dates[key] ?? [];
+	return first
+		? `首次收录 ${first}${last > first ? ` · 最近更新 ${last}` : ""}`
+		: "";
+}
 const groups = [...new Set(papers.map((p) => p.group))];
 ---
 <Layout title={title}>
 <article data-pagefind-body class="card-base p-6 md:p-9 text-90">
 <h1 class="text-3xl font-bold">{title}</h1>
-{posts.map(p=><a href={getPostUrlBySlug(p.slug)}><small>{p.data.tags.join(' / ')}</small><strong>{p.data.title}</strong>{p.data.description}</a>)}
+{posts.map(p=><a href={getPostUrlBySlug(p.slug)}><small>{p.data.tags.join(' / ')}</small><strong>{p.data.title}</strong><span class="dates">首次编写 {day(p.data.published)}{p.data.updated && p.data.updated>p.data.published && " · 最近更新 "+day(p.data.updated)}</span>{p.data.description}</a>)}
 {section==='projects'&&<><h2>GitHub 公开仓库</h2>{repos.map(r=><a href={'https://github.com/gwbsd/'+r.name}><strong>{r.name} ↗</strong>{r.description}</a>)}</>}
-{section==="study"&&<><h2>专题笔记 · HTML 源文件（另存后用浏览器打开）</h2>{study.map(file=><a href={"https://raw.githubusercontent.com/gwbsd/study-notes-resources/main/学习笔记/"+encodeURIComponent(file)}>{file.slice(0,-5)} ↓</a>)}</>}
+{section==="study"&&<><h2>专题笔记 · HTML 源文件（另存后用浏览器打开）</h2>{study.map(file=><a href={"https://raw.githubusercontent.com/gwbsd/study-notes-resources/main/学习笔记/"+encodeURIComponent(file)}>{file.slice(0,-5)} ↓<span class="dates">{stamp("学习笔记/"+file)}</span></a>)}</>}
 {section==='study'&&<a href="https://github.com/gwbsd/study-notes-resources/tree/main/学习笔记"><strong>更多学习资料 ↗</strong>World Action Model 与机器人数据笔记</a>}
 {section==='papers'&&<>
 <p class="mt-3">共 {papers.length} 篇，点击标题前往 GitHub 阅读原文。</p>
 <nav>{groups.map(g=><a href={'#'+g}>{g} · {papers.filter(p=>p.group===g).length}</a>)}</nav>
-{groups.map(g=><section><h2 id={g}>{g==='WM'?'WM · 世界模型':g}</h2>{papers.filter(p=>p.group===g).map(p=><a href={p.url}>{p.title} ↗</a>)}</section>)}
+{groups.map(g=><section><h2 id={g}>{g==='WM'?'WM · 世界模型':g}</h2>{papers.filter(p=>p.group===g).map(p=><a href={p.url}>{p.title} ↗<span class="dates">{stamp(decodeURIComponent(p.url.split("/main/")[1]))}</span></a>)}</section>)}
 </>}
 </article>
 </Layout>
 <style>
+.dates{display:block;font-size:.85rem;opacity:.75;margin:.25rem 0;font-variant-numeric:tabular-nums}
 h2{font-weight:700;font-size:1.35rem;margin-top:2rem;scroll-margin-top:6rem}
 a{display:block;padding:1rem 0;border-bottom:1px solid var(--line-divider);overflow-wrap:anywhere}
 a:hover,small,nav a{color:var(--primary)}
