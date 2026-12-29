@@ -29,3 +29,6 @@ yarn.lock
 # ide
 .idea
 *.iml
+
+/src/reading/
+/public/note-images/

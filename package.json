@@ -3,8 +3,8 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev": "astro dev",
-    "start": "astro dev",
+    "dev": "node scripts/note-dates.mjs && astro dev",
+    "start": "pnpm dev",
     "check": "astro check",
     "build": "node scripts/sync.mjs && node scripts/note-dates.mjs && astro build && pagefind --site dist",
     "preview": "astro preview",
